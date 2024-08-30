@@ -1,10 +1,7 @@
-> **Warning**
-> 
-> If you are on linux remove `line 1` from `userChrome.css` !
+This css is made with "ricers" in mind, that means I made css in a way that supports some easy customization options, and it also works with themes made for the default firefox. This wiki contains most of the easy customization options of this theme, that require no css skills at all.
 
-> **Note**
->
-> These configurations need to be done in `userChrome.css` unless said otherwise
+
+
 
 ## Hiding buttons
 
@@ -50,4 +47,3 @@ Add your image to the chrome folder and name it `NewtabBackground.png`
 
 Add your image to the chrome folder and name it `NavbarBackground.png`
 
-</details>
