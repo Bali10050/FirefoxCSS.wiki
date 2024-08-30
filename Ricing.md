@@ -2,25 +2,6 @@ This css is made with "ricers" in mind, that means I made css in a way that supp
 
 
 
-
-## Hiding buttons
-
-> Reload/stop button
-
-Remove the `/*  ` from the beginning of `line 4`
-
-> Forward/back button
-
-Remove the `/*  ` from the beginning of `line 6`
-
-> X-button from the tabs
-
-Remove the `/*  ` from the beginning of `line 8`
-
-> Newtab button
-
-Remove the `/*  ` from the beginning of `line 10`
-
 ## General changes
 > Navbar width
 
