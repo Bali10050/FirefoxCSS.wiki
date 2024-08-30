@@ -33,17 +33,3 @@ You can set a custom border radius for the tabs on `line 15`
 > Tabs Height
 
 You can set the tabs height on `line 17`
-
-## Changing the background image:
-> General background
-
-Add your image to the chrome folder and name it `Background.png`
-
-> Background only for newtab
-
-Add your image to the chrome folder and name it `NewtabBackground.png`
-
-> Background only for navbar
-
-Add your image to the chrome folder and name it `NavbarBackground.png`
-
