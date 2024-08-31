@@ -1,16 +1,2 @@
 This css is made with "ricers" in mind, that means I made css in a way that supports some easy customization options, and it also works with themes made for the default firefox. This wiki contains most of the easy customization options of this theme, that require no css skills at all.
 
-
-
-## General changes
-> Navbar width
-
-You can set the navbar width on `line 16`
-
-> Tabs border radius
-
-You can set a custom border radius for the tabs on `line 15`
-
-> Tabs Height
-
-You can set the tabs height on `line 17`
